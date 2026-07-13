@@ -1,0 +1,14 @@
+# Local backups (created during pull)
+*.tar.gz
+*.sql
+*.sql.gz
+
+# OS / editor
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Test artifacts
+test-output/
+*.log
